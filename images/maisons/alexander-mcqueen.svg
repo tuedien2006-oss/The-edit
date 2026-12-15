@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <rect width="600" height="800" fill="#0F0F0F"/>
+  <rect x="28" y="28" width="544" height="744" fill="none" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="1.2"/>
+  <text x="48" y="68" fill="#B8B1A8" font-family="Inter, sans-serif" font-size="14" letter-spacing="3">PLATE VI · SAVILE ROW</text>
+  <text x="552" y="68" text-anchor="end" fill="#B8B1A8" font-family="Inter, sans-serif" font-size="14" letter-spacing="2">EST. 1992</text>
+  <line x1="300" y1="120" x2="300" y2="672" stroke="#FAF9F6" stroke-opacity="0.2" stroke-dasharray="8 8"/>
+  <line x1="72" y1="244" x2="528" y2="244" stroke="#FAF9F6" stroke-opacity="0.15"/>
+  <line x1="72" y1="454" x2="528" y2="454" stroke="#961626" stroke-width="1.6" stroke-dasharray="6 6"/>
+  <path d="M126 208 L242 164 L300 294 L358 164 L474 208 L428 340 L382 454 L418 564 L300 534 L182 564 L218 454 L172 340 Z" fill="none" stroke="#FAF9F6" stroke-width="2.4"/>
+  <path d="M242 164 L182 272 L300 372 L418 272 L358 164" fill="none" stroke="#961626" stroke-width="2.6"/>
+  <path d="M228 248 Q246 394 224 548" fill="none" stroke="#FAF9F6" stroke-opacity="0.48" stroke-width="1.5"/>
+  <path d="M372 248 Q354 394 376 548" fill="none" stroke="#FAF9F6" stroke-opacity="0.48" stroke-width="1.5"/>
+  <circle cx="300" cy="404" r="5" fill="#FAF9F6"/>
+  <circle cx="300" cy="454" r="5" fill="#961626"/>
+  <text x="78" y="442" fill="#C7C1B8" font-family="Inter, sans-serif" font-size="13" letter-spacing="2">WAIST SUPPRESSION</text>
+  <line x1="48" y1="726" x2="552" y2="726" stroke="#FFFFFF" stroke-opacity="0.15" stroke-width="1"/>
+  <text x="48" y="754" fill="#FAF9F6" font-family="Georgia, serif" font-style="italic" font-size="18">Alexander McQueen — Bespoke Barathea Pattern</text>
+  <text x="552" y="754" text-anchor="end" fill="#C7C1B8" font-family="Inter, sans-serif" font-size="13">DRAFT 06</text>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 800">
+  <rect width="600" height="800" fill="#F4F1EA"/>
+  <rect x="28" y="28" width="544" height="744" fill="none" stroke="#E2DDD8" stroke-width="1.5"/>
+  <text x="48" y="68" fill="#5C5752" font-family="Inter, sans-serif" font-size="14" letter-spacing="3">PLATE III · NEW YORK</text>
+  <text x="552" y="68" text-anchor="end" fill="#5C5752" font-family="Inter, sans-serif" font-size="14" letter-spacing="2">EST. 2006</text>
+  <line x1="60" y1="150" x2="540" y2="150" stroke="#D5CFC7" stroke-width="1"/>
+  <line x1="60" y1="335" x2="540" y2="335" stroke="#6B0F1A" stroke-width="1.5" stroke-dasharray="6 7"/>
+  <line x1="60" y1="680" x2="540" y2="680" stroke="#D5CFC7" stroke-width="1"/>
+  <path d="M196 178 L404 178 L452 328 L404 335 L408 672 L308 672 L300 422 L292 672 L192 672 L196 335 L148 328 Z" fill="#FFFFFF" stroke="#111111" stroke-width="2.2"/>
+  <path d="M250 178 Q300 220 350 178" fill="none" stroke="#111111" stroke-width="1.8"/>
+  <line x1="196" y1="335" x2="404" y2="335" stroke="#111111" stroke-width="1.6"/>
+  <line x1="246" y1="335" x2="242" y2="672" stroke="#D5CFC7" stroke-width="1.4"/>
+  <line x1="354" y1="335" x2="358" y2="672" stroke="#D5CFC7" stroke-width="1.4"/>
+  <text x="532" y="322" text-anchor="end" fill="#6B0F1A" font-family="Inter, sans-serif" font-size="13" letter-spacing="2">1/3 WAIST</text>
+  <text x="532" y="666" text-anchor="end" fill="#5C5752" font-family="Inter, sans-serif" font-size="13" letter-spacing="2">2/3 COLUMN</text>
+  <line x1="48" y1="726" x2="552" y2="726" stroke="#E2DDD8" stroke-width="1"/>
+  <text x="48" y="754" fill="#111111" font-family="Georgia, serif" font-style="italic" font-size="18">The Row — Fluid Tailored Wool Column</text>
+  <text x="552" y="754" text-anchor="end" fill="#5C5752" font-family="Inter, sans-serif" font-size="13">01:02</text>
+</svg>

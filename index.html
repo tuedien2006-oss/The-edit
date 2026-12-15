@@ -21,9 +21,128 @@
       href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;0,6..96,600;0,6..96,700;1,6..96,400;1,6..96,500&family=Inter:wght@300;400;500;600&display=swap"
       rel="stylesheet"
     />
+    <link rel="stylesheet" href="./css/style.css" />
   </head>
-  <body class="bg-[#FAF9F6] text-[#111111] antialiased selection:bg-[#6B0F1A] selection:text-[#FAF9F6]">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
+  <body>
+    <!-- Top Bar Contract: 3 Zones (Wordmark · 4 Single-Line Links · 1 Primary Action) -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#/editorial" class="brand-wordmark" data-route="editorial">THE EDIT</a>
+
+        <nav class="main-nav" aria-label="Primary Navigation">
+          <a href="#/editorial" class="nav-link" data-route="editorial">Editorial</a>
+          <a href="#/guides" class="nav-link" data-route="guides">Styling Guides</a>
+          <a href="#/archives" class="nav-link" data-route="archives">Maison Archives</a>
+          <a href="#/fitting-room" class="nav-link" data-route="fitting-room">Fitting Room</a>
+        </nav>
+
+        <div class="header-actions">
+          <a href="#/style-dna" class="btn-oxblood nav-cta" data-route="style-dna">
+            Style DNA Quiz
+          </a>
+          <button
+            type="button"
+            id="mobile-menu-btn"
+            class="mobile-menu-btn"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+          >
+            Menu
+          </button>
+        </div>
+      </div>
+
+      <div id="mobile-drawer" class="mobile-drawer" hidden>
+        <a href="#/editorial" class="mobile-nav-link" data-route="editorial">Editorial</a>
+        <a href="#/guides" class="mobile-nav-link" data-route="guides">Styling Guides</a>
+        <a href="#/archives" class="mobile-nav-link" data-route="archives">Maison Archives</a>
+        <a href="#/fitting-room" class="mobile-nav-link" data-route="fitting-room">Fitting Room</a>
+        <a href="#/style-dna" class="btn-oxblood mobile-cta" data-route="style-dna">
+          Style DNA Quiz
+        </a>
+      </div>
+    </header>
+
+    <!-- Continuous Running Editorial Marquee Banner -->
+    <div class="running-banner" aria-label="Editorial Highlights Ticker">
+      <div class="running-track">
+        <div class="running-group">
+          <a href="#/editorial" class="running-item">ISSUE NO. 14 · AUTUMN / WINTER</a>
+          <span class="running-sep">·</span>
+          <a href="#/fitting-room" class="running-item">COUTURE FITTING SALON NOW OPEN</a>
+          <span class="running-sep">·</span>
+          <a href="#/guides" class="running-item">THE 1/3 TO 2/3 SILHOUETTE RULE</a>
+          <span class="running-sep">·</span>
+          <a href="#/archives" class="running-item">SAINT LAURENT · MAX MARA · THE ROW · BOTTEGA VENETA · MAISON MARGIELA · ALEXANDER MCQUEEN</a>
+          <span class="running-sep">·</span>
+          <a href="#/style-dna" class="running-item">DISCOVER YOUR STYLE DNA</a>
+          <span class="running-sep">·</span>
+        </div>
+        <div class="running-group" aria-hidden="true">
+          <a href="#/editorial" class="running-item" tabindex="-1">ISSUE NO. 14 · AUTUMN / WINTER</a>
+          <span class="running-sep">·</span>
+          <a href="#/fitting-room" class="running-item" tabindex="-1">COUTURE FITTING SALON NOW OPEN</a>
+          <span class="running-sep">·</span>
+          <a href="#/guides" class="running-item" tabindex="-1">THE 1/3 TO 2/3 SILHOUETTE RULE</a>
+          <span class="running-sep">·</span>
+          <a href="#/archives" class="running-item" tabindex="-1">SAINT LAURENT · MAX MARA · THE ROW · BOTTEGA VENETA · MAISON MARGIELA · ALEXANDER MCQUEEN</a>
+          <span class="running-sep">·</span>
+          <a href="#/style-dna" class="running-item" tabindex="-1">DISCOVER YOUR STYLE DNA</a>
+          <span class="running-sep">·</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Dynamic Single Page Application Root -->
+    <main id="app-root" class="main-canvas" aria-live="polite"></main>
+
+    <!-- Obsidian Editorial Footer -->
+    <footer class="site-footer">
+      <div class="container footer-wrap">
+        <div class="footer-grid">
+          <div class="footer-colophon">
+            <p class="footer-brand">THE EDIT</p>
+            <p class="footer-desc">
+              An editorial minimalism and quiet luxury publication devoted to enduring silhouette
+              architecture, archival house craft, and thoughtful personal styling.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <p class="footer-heading">DEPARTMENTS</p>
+            <ul class="footer-list">
+              <li><a href="#/editorial">Editorial Cover</a></li>
+              <li><a href="#/guides">Styling Guides</a></li>
+              <li><a href="#/archives">Maison Archives</a></li>
+              <li><a href="#/style-dna">Style DNA Quiz</a></li>
+              <li><a href="#/fitting-room">Virtual Fitting Room</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <p class="footer-heading">MAISON INDEX</p>
+            <ul class="footer-maison-grid">
+              <li><button type="button" class="footer-maison-btn" data-open-maison="saint-laurent">Saint Laurent</button></li>
+              <li><button type="button" class="footer-maison-btn" data-open-maison="max-mara">Max Mara</button></li>
+              <li><button type="button" class="footer-maison-btn" data-open-maison="the-row">The Row</button></li>
+              <li><button type="button" class="footer-maison-btn" data-open-maison="bottega-veneta">Bottega Veneta</button></li>
+              <li><button type="button" class="footer-maison-btn" data-open-maison="maison-margiela">Maison Margiela</button></li>
+              <li><button type="button" class="footer-maison-btn" data-open-maison="alexander-mcqueen">Alexander McQueen</button></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; <span id="footer-year"></span> THE EDIT Editorial Press. All rights reserved.</p>
+          <p>Paris · Milan · New York · London</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Modal Overlay Container for Articles & Maison Monographs -->
+    <div id="modal-root"></div>
+
+    <script src="./js/editorialData.js" defer></script>
+    <script src="./js/app.js" defer></script>
   </body>
 </html>
