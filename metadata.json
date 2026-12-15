@@ -1,0 +1,6 @@
+{
+  "name": "THE EDIT",
+  "description": "An editorial minimalism and quiet luxury fashion magazine and personal styling studio featuring practical proportion guides, Maison Archives, an interactive Style DNA quiz, and a Virtual Fitting Room.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
